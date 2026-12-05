@@ -95,7 +95,7 @@ ps：同一套访问壁垒、支付门槛与风控焦虑，还在相反的价格
 
 把它们连成一条完整的流水线，同时在下方放一条正规算力通道做对照，全貌就非常清楚了：
 
-![AI 算力灰产完整产业链与合规对照轨道](./pic/ai-gray-supply-chain.png)
+![AI 算力灰产完整产业链与合规对照轨道](./pic/ai-gray-supply-chain.webp)
 
 面对几十倍的套餐价差，这套生意先要解决两个上游问题：怎么把包月额度变成 API，以及源源不断的廉价账号从哪来。
 
@@ -233,7 +233,7 @@ $$\text{单号可榨取算力的变现价} > \text{接码与邮箱费} + \text{�
 **猫腻一：模型调包降级，而且“问它是谁”早就测不出来了。**
 顶级模型（如 GPT-6.2 Astra \$8/\$40、Claude Opus 5.5 \$4/\$20）和轻量模型（如 Claude Haiku 5.5 \$0.10/\$0.50、DeepSeek V4 Flash \$0.14/\$0.28）之间隔着 **20 到 100 倍**的价格鸿沟。按旗舰扣费、后台按比例或全量路由给 Haiku、旧版量化模型甚至廉价开源模型，在低价中转圈早就不是新鲜事。
 
-![DeepSeek伪装 Claude](./pic/ai-gray-deepseek-as-claude.png)
+![DeepSeek伪装 Claude](./pic/ai-gray-deepseek-as-claude.webp)
 
 你以为问一句“你是谁”或者“9.11 和 9.9 谁大”就能验明正身？在 2026 年，这套测法基本已经失效了。很多中转站不仅会在后台偷偷塞一段系统提示词，让廉价模型一口咬定自己是“GPT-6”或“Claude”，还会直接上**关键词路由规则**——检测到常见的测假提问，切给真模型应付你；等你开始干正事写代码、写长文，立刻切回便宜模型。甚至有媒体调查发现，连部分号称专门检测中转站“掺水率”的第三方测评网站，自己都挂着推荐导流名单，裁判本身就在利益链里。
 
@@ -246,7 +246,7 @@ $$\text{单号可榨取算力的变现价} > \text{接码与邮箱费} + \text{�
 
 2026 年 [V2EX 社区的一份实测复盘](https://www.v2ex.com/t/1208975)给出了直观对比：同样的模型、同样 60,000 Token 的上下文、同样标着 0.5× 倍率，**触发“永动缓存写入”的中转站，多轮对话下来实际花费比支持真缓存的站点贵了 4 倍以上。** 表面看着便宜，实际付得比走正规渠道还多。
 
-![假缓存陷阱实测：名义同为 0.5× 倍率，无缓存中转站实际贵出 4 倍以上](./pic/ai-gray-fake-cache.png)
+![假缓存陷阱实测：名义同为 0.5× 倍率，无缓存中转站实际贵出 4 倍以上](./pic/ai-gray-fake-cache.webp)
 
 **猫腻三：暗中截断上下文与静默换源。**
 长文档或大型代码库重构动辄消耗几万输入 Token。为了省输入成本，部分中转站会在网关层偷偷砍掉中间的对话历史；或者在上游官号被封后，不声不响把标着“官转”的线路静默切成逆向网页接口。你只会觉得模型突然变蠢、前文刚说过的话转头就忘，却根本找不到证据。
@@ -287,9 +287,9 @@ PS：我的个人助理项目也即将上线咯
 
 简单预览：
 
-![Pat 工作流简单预览](./pic/pat-preview-learn.png)
+![Pat 工作流简单预览](./pic/pat-preview-learn.webp)
 
-<video controls playsinline preload="metadata" poster="/videos/pat-promo-poster.png" style="width: 100%; border-radius: 8px;">
+<video controls playsinline preload="metadata" poster="/videos/pat-promo-poster.webp" style="width: 100%; border-radius: 8px;">
   <source src="/videos/pat-promo-v7-zh.mp4" type="video/mp4" />
 </video>
 
@@ -330,7 +330,7 @@ PS：我的个人助理项目也即将上线咯
 - 社区同样曝光 Google 封禁了将 \$250/月 AI Ultra 订阅的 Antigravity 额度接入第三方代理工具的账号；
 - 媒体报道 Anthropic 于 **2026 年 4 月**率先引入政府证件 + 人脸自拍强制 KYC；Google Cloud 于 **11 月 16 日**切断 300 美元免费试用调用 Gemini 的通道；OpenAI 于 **11 月 26 日**堵住了 GPT-6.2 订阅少计费的漏洞。
 
-![2024–2026 攻防演进时间线：从“扫 Key 盗刷”到“反蒸馏与监管亮剑”](./pic/ai-gray-timeline.png)
+![2024–2026 攻防演进时间线：从“扫 Key 盗刷”到“反蒸馏与监管亮剑”](./pic/ai-gray-timeline.webp)
 
 风控加码后，市场反而出现了两种并行的反直觉结果：
 
